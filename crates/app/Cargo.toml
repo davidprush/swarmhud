@@ -1,0 +1,27 @@
+[package]
+name = "swarmhud"
+description = "SwarmHUD: macOS Apple Silicon swarm terminal (userland port of llm.asm baremetal-swarm)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "swarmhud"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = { workspace = true }
+swarmhud-proto = { path = "../proto" }
+swarmhud-transport = { path = "../transport" }
+swarmhud-signing = { path = "../signing" }
+swarmhud-runtime = { path = "../runtime" }
+swarmhud-telemetry = { path = "../telemetry" }
+swarmhud-repair = { path = "../repair" }
+swarmhud-tui = { path = "../tui" }
+
+[dev-dependencies]
+wat = "1.264"
+swarmhud-proto = { path = "../proto" }
+swarmhud-repair = { path = "../repair" }

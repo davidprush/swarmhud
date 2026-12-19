@@ -1,0 +1,11 @@
+target/
+tools/venv/
+golden/verify/
+models/
+runtimes/
+tmp/
+tools/fleet-archive/
+tools/__pycache__/
+*.tgz
+.DS_Store
+*.log

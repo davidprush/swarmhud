@@ -1,0 +1,14 @@
+[package]
+name = "swarmhud-heal"
+description = "SwarmHUD S7: end-to-end self-test, signed SOS, Doctor patch, Owner hot swap and Witness verify over the 3-node multi-link sim"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version = "1.97"
+
+[dependencies]
+swarmhud-proto = { path = "../proto" }
+swarmhud-signing = { path = "../signing" }
+swarmhud-transport = { path = "../transport" }
+swarmhud-repair = { path = "../repair" }

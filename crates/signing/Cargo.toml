@@ -1,0 +1,15 @@
+[package]
+name = "swarmhud-signing"
+description = "SwarmHUD signed messaging: HMAC-SHA256, replay guards, SWM1 signing, Keychain keys (Security framework)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+swarmhud-proto = { path = "../proto" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "3"
+core-foundation = "0.10"

@@ -1,0 +1,13 @@
+[package]
+name = "swarmhud-transport"
+description = "SwarmHUD link layer: link choice policy and signed messaging (S4), multi-link failover (S5), read-only interface discovery (S5b)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+swarmhud-proto = { path = "../proto" }
+swarmhud-signing = { path = "../signing" }
+swarmhud-netif = { path = "../netif" }

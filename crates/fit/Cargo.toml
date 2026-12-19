@@ -1,0 +1,11 @@
+[package]
+name = "swarmhud-fit"
+description = "SwarmHUD S10a: advisory model fit (FITS / TIGHT / NO FIT) for SwarmHUD's own models, calibrated on SwarmHUD's S3 benchmarks; no network, no llmfit dependency"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+swarmhud-telemetry = { path = "../telemetry" }

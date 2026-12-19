@@ -1,0 +1,14 @@
+# Recorded by: swarmhud --record-telemetry 64 on BotMachine under MLX GPU load (2048x2048 matmul loop), 2026-12-16 16:24:58 EST. Live MacTelemetry readings; default golden-render telemetry source.
+chip=Apple M1
+gpu_cores=8
+mem_total_bytes=17179869184
+mem_used_bytes=6732546048
+page_size=16384
+gpu_temp_c=68.87
+gpu_temp_src=IOHID avg of 2 GPU sensors
+gpu_busy_pct=98.0
+thermal_level=0
+os_version=27.2.1
+arch=arm64
+busy_history=100.0,99.0,99.0,98.0,99.0,98.0,98.0,97.0,98.0,98.0,97.0,98.0,98.0,98.0,97.0,97.0,97.0,97.0,98.0,97.0,97.0,97.0,97.0,98.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,96.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0,97.0
+uptime_s=69

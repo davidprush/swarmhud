@@ -1,0 +1,45 @@
+SwarmHUD
+Copyright (c) 2026 David P. Rush. Licensed under the MIT License (see LICENSE).
+
+SwarmHUD is a macOS userland port of the swarm demo in llm.asm (branch
+alesha-pro/baremetal-swarm, https://github.com/alesha-pro/llm.asm/tree/alesha-pro/baremetal-swarm).
+No llm.asm code is copied verbatim; its message, status, fault-report and log formats, enum
+tables, routes, header names, theme presets (matrix, doom) and screen layout are reused as
+specifications and type definitions (crates/proto, crates/tui). That work is used under the
+following notice:
+
+----------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Alexey Fateev (alesha-pro)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+----------------------------------------------------------------------------
+
+Fonts used by the review tooling (tools/render_png.py) and recommended for the terminal;
+they are not compiled into the swarmhud binary:
+
+- PxPlus IBM VGA 8x16, from The Ultimate Oldschool PC Font Pack v2.2 by VileR,
+  https://int10h.org/oldschool-pc-fonts/ - licensed CC BY-SA 4.0
+  (third_party/fonts/oldschool-pc-font-pack/LICENSE.TXT). Unmodified files.
+- Cozette 1.30.0 by the-moonwitch (slavfox), https://github.com/the-moonwitch/Cozette -
+  MIT License (third_party/fonts/cozette/LICENSE). Unmodified files.
+
+HUDdy palette values come from David P. Rush's HUDdy themes
+(https://github.com/davidprush/huddy-themes, PALETTE.md, MIT; VS Code id davidprush.huddy-theme).

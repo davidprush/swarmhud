@@ -1,0 +1,40 @@
+  SwarmHUD   Qwen3.5-4B / SWARM #1 DOCTOR   SIM: runtime, swarm    ┌────────┐                                                   
+ GPU 69C NOM | 6/16G | 27.4 t/s  10.77.0.11:8080 | CTX 1184/32K    │ F1:HUD │  F2:APPS    F3:sysmon   FOCUS:CHAT   ■ INFERRING  
+                                                                   └────────┘                                                   
+┌ CHAT :: Qwen3.5-4B-MLX-4bit ────────────────────── 32K | EFF:OFF | TOOLS:OFF ┐┌──────────────────────────────────────────────┐
+│ Swarm> SwarmHUD node 01 DOCTOR  /  10.77.0.11                                ││ GPU HUD :: nvtop (Apple M1)                  │
+│ macOS 27.2.1  /  Qwen3.5-4B-MLX-4bit (MLX)  /  Apple M1                      │└──────────────────────────────────────────────┘
+│ Swarm> roll call: Node 2 WITNESS, Node 3 OWNER  /  link TB                   │┌─ GPU 0 :: Apple M1 ──────────────────────────┐
+│ [RX SOS <- Node 3] HMAC OK                                                   ││ PCIe : on-die (SoC)             CORES: 8 GPU │
+│ Node 3> tps_bar self-test failed, sending source and 5 vectors               ││ ARCH : Apple M1 | arm64 | unified memory     │
+│ Swarm> FAULT / TPS GRAPH                                                     ││ PSTAT: nominal (thermal; no P-states)        │
+│ 2475 / 2501 inputs failed                                                    ││ TEMP : 69C  ■■■■■■■■■■■■■■■■■■■■■■■■■■■■ 95C │
+│ Qwen3.5> x / 2500 truncates to 0 for every x below 2500, so the bar stays at │└──────────────────────────────────────────────┘
+│          0% until full scale. Multiply before dividing.                      │┌─ GPU COMPUTE UTIL (NVTOP) ───────────────────┐
+│ Qwen3.5> PATCH: x * 100 / 2500                                               ││ CORE ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  98% │
+│ Swarm> PATCHING / Tiny C / Bank B                                            ││ 100┤·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█ │
+│ [RX <- Node 3] HMAC OK                                                       ││   0┤·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█·█ │
+│ FORWARD 2501/2501 PASS                                                       ││ GR: ACTIVE  ¦  QMD TENSOR GRAPH SIM          │
+│ REVERSE 2501/2501 PASS                                                       │└──────────────────────────────────────────────┘
+│ Bank A -> Bank B  |  RAM                                                     │┌─ UNIFIED MEMORY (16 GB) ─────────────────────┐
+│ CRC32 c88fa686 -> 0fb6e337                                                   ││ VRAM ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  39% │
+│ Swarm> HEALED / GRAPH LIVE                                                   ││ USED : 6420 / 16384 MiB                      │
+│ [VERIFIED] GET /swarm/status                                                 ││ FREE : 9964 MiB (16K PAGES)                  │
+│ Node 3 / GEN 2 / CRC32 0fb6e337                                              ││ █████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ │
+│ Live throughput bar: 44%                                                     ││ ■ WTS 2.3G  ■ KV 32K  ■ IMMA+ACT+GSP SIM     │
+│ You> status of the swarm?                                                    │└──────────────────────────────────────────────┘
+│ Qwen3.5> All three nodes are HEALTHY. Node 3 runs bank B (gen 2, CRC32       │┌─ INFERENCE & CONTEXT ─ SIM ──────────────────┐
+│          0fb6e337), verified by Node 2.                                      ││ 27.4 tok/s                         PEAK 31.2 │
+│                                                                              ││   0┤·█·█·█·█·█·█·▄·▄·▄·▄·█·█·▄·▄·▄·█·█·█·▄·▄ │
+│                                                                              ││ CTX  ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   4% │
+│                                                                              ││ TOKS : 1184 / 32768 (-- KV)                  │
+│                                                                              ││ GEN  : 198 tok | TURNS: 3                    │
+│                                                                              │└──────────────────────────────────────────────┘
+│                                                                              │┌─ RING-0 RUNTIME ─ NET SIM ───────────────────┐
+│                                                                              ││ HOST : arm64 macOS 27.2.1 (userland)         │
+│                                                                              ││ UPTM : 00:01:09 | 32K NATIVE                 │
+│                                                                              ││ KV   : -- (SIM)                              │
+│ ──────────────────────────────────────────────────────────────────────────── ││ I/O  : Ghostty 128x40 + TTY                  │
+│ > █                                                                          ││ NET: OFFLINE 10.77.0.11 DOWN CRC -------- -- │
+└────────────────────────────────────────────────────────────── TRANSCRIPT SIM ┘└──────────────────────────────────────────────┘
+ TAB:Switch Focus  F1:HUD  F2:Apps  F3:sysmon  ESC:Chat                           /reset /clear /effort /tools /apps /net /help 

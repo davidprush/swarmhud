@@ -1,0 +1,13 @@
+[package]
+name = "swarmhud-telemetry"
+description = "SwarmHUD telemetry interface with a macOS sysctl reader and a mock"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libc = { workspace = true }

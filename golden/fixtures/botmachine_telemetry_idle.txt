@@ -1,0 +1,14 @@
+# Recorded by: swarmhud --record-telemetry 64 on BotMachine (MacBook Air M1, 16 GB), 2026-12-16 15:08:25 EST. Live MacTelemetry readings; used as the golden-render telemetry source.
+chip=Apple M1
+gpu_cores=8
+mem_total_bytes=17179869184
+mem_used_bytes=7165919232
+page_size=16384
+gpu_temp_c=30.00
+gpu_temp_src=IOHID avg of 2 GPU sensors
+gpu_busy_pct=0.0
+thermal_level=0
+os_version=27.2.1
+arch=arm64
+busy_history=0.0,0.0,0.0,1.0,2.0,2.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,2.0,2.0,0.0,1.0,2.0,0.0,1.0,2.0,2.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+uptime_s=70

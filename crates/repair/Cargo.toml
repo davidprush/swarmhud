@@ -1,0 +1,17 @@
+[package]
+name = "swarmhud-repair"
+description = "SwarmHUD sandboxed A/B hot-swap repair slot: signed wasm modules in wasmtime (no WASI, no imports), fuel and memory caps"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+# wasmtime 51 needs rustc 1.97 (BotMachine builds with 1.100.1).
+rust-version = "1.97"
+
+[dependencies]
+swarmhud-signing = { path = "../signing" }
+# Safe API only; no WASI, no wat text parser, no async, no component model, no parallel compilation threads.
+wasmtime = { version = "51.0.1", default-features = false, features = ["runtime", "cranelift", "std"] }
+
+[dev-dependencies]
+wat = "1.264"

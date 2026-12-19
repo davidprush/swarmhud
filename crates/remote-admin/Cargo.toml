@@ -1,0 +1,24 @@
+[package]
+name = "swarmhud-remote-admin"
+description = "SwarmHUD S10b: remote management from any instance - read-only by default, HMAC-signed commands with replay/receipt semantics, at-most-once failover, hash-chained audit log"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version = "1.97"
+
+[dependencies]
+swarmhud-signing = { path = "../signing" }
+swarmhud-heal = { path = "../heal" }
+swarmhud-fit = { path = "../fit" }
+swarmhud-telemetry = { path = "../telemetry" }
+swarmhud-netif = { path = "../netif" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "3"
+security-framework-sys = "2"
+core-foundation = "0.10"
+
+[[bin]]
+name = "swarmhud-s10-net"
+path = "src/bin/swarmhud-s10-net.rs"

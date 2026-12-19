@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/proto",
+    "crates/transport",
+    "crates/netif",
+    "crates/signing",
+    "crates/runtime",
+    "crates/telemetry",
+    "crates/repair",
+    "crates/heal",
+    "crates/fit",
+    "crates/remote-admin",
+    "crates/tui",
+    "crates/app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["David P. Rush <davidprush@gmail.com>"]
+rust-version = "1.80"
+
+[workspace.dependencies]
+ratatui = { version = "0.29", default-features = false, features = ["crossterm"] }
+libc = "0.2"
+
+[profile.release]
+lto = "thin"
+codegen-units = 4

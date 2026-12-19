@@ -1,0 +1,233 @@
+# Approved changes to the locked S2 128x40 baseline (golden/s2_locked/, approved by David 2026-12-16 17:08 EST).
+# crates/app/tests/s2_lock_gate.rs fails any 128x40 render that differs from the locked files, unless
+# every differing cell is covered by one of the entries below. Add an entry only for a fix that was
+# approved, with the approval date. Region is 0-based and inclusive: "rows A-B, cols C-D".
+# relocked = "YYYY-MM-DD" (optional): the change was folded into a re-lock; the entry no longer whitelists cells.
+# files: locked names without extension (e.g. "node01_huddy_128x40", "idle_node01_fault_128x40_basic"), or "*".
+#
+# Example (not active):
+# [[change]]
+# id = "S3-001"
+# reason = "INFERENCE card shows the live engine label instead of SIM (approved by ... on ...)"
+# files = ["*"]
+# region = "rows 26-26, cols 80-127"
+# date = "2026-12-17"
+
+# S3-RENAME-QWEN35: Qwen3-4B -> Qwen3.5-4B (full name Qwen3.5-4B-MLX-4bit, chat prefix Qwen3.5>). One entry per row.
+# 319 cells per locked file, identical in all 12 files. Gate passed with only these cells, then re-locked 2026-12-16 (golden/s2_locked/README.txt); relocked entries are a record, not a whitelist.
+
+[[change]]
+id = "S3-RENAME-QWEN35"
+reason = "David approved rename Dec 16 5:48 PM ET (top bar model name; the SIM pill after it shifts 2 cols)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 0-0, cols 18-63"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+[[change]]
+id = "S3-RENAME-QWEN35"
+reason = "David approved rename Dec 16 5:48 PM ET (CHAT title model name)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 3-3, cols 15-29"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+[[change]]
+id = "S3-RENAME-QWEN35"
+reason = "David approved rename Dec 16 5:48 PM ET (transcript "macOS / model (MLX)" line)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 5-5, cols 24-56"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+[[change]]
+id = "S3-RENAME-QWEN35"
+reason = "David approved rename Dec 16 5:48 PM ET (chat prefix Qwen3.5> and its line shifted 2 cols)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 11-11, cols 7-77"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+[[change]]
+id = "S3-RENAME-QWEN35"
+reason = "David approved rename Dec 16 5:48 PM ET (continuation line, indented to the longer prefix)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 12-12, cols 9-56"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+[[change]]
+id = "S3-RENAME-QWEN35"
+reason = "David approved rename Dec 16 5:48 PM ET (chat prefix Qwen3.5> line)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 13-13, cols 7-31"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+[[change]]
+id = "S3-RENAME-QWEN35"
+reason = "David approved rename Dec 16 5:48 PM ET (chat prefix Qwen3.5> line)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 25-25, cols 7-71"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+[[change]]
+id = "S3-RENAME-QWEN35"
+reason = "David approved rename Dec 16 5:48 PM ET (continuation line, indented to the longer prefix)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 26-26, cols 9-40"
+date = "2026-12-16"
+relocked = "2026-12-16"
+# S3-KV-LABEL: RING-0 RUNTIME KV row shows the live engine, the layer count read from the loaded model's files and
+# the KV type in use; the SIM renders (all 12 locked files) show "-- (SIM)" instead of the hard-coded "36L FP16 (MLX)".
+# 14 cells per locked file (text 13, style 6, union 14), identical in all 12 files.
+
+[[change]]
+id = "S3-KV-LABEL"
+reason = "David approved at 7:16 PM ET: Yes, fix that line only"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 35-35, cols 89-102"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+# S3-POLISH-1: INFERENCE "(FP16 KV)" was wrong for the running config (MLX runs BF16 KV for Qwen3.5-4B, the llama.cpp
+# drive runs q4_0). It now shows the KV type in use; the SIM renders show "(-- KV)". 8 cells per locked file, all 12 files.
+
+[[change]]
+id = "S3-POLISH-1"
+reason = "David approved at 7:17 PM ET: Fix everything and anything. Let's make it superb!"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 29-29, cols 103-110"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+# S3-POLISH-2: the sandboxed app slot is not active until S6. F2 shows the app as muted "OFF" (theme muted token) instead of
+# green "READY" (row 5, cols 98-102), and F3 shows muted "[OFF]" instead of green "[LIVE]" (row 3, cols 99-104).
+# Record only: 0 locked cells. The locked set is the F1 HUD with the SIM runtime; this view is not in it. The entry is
+# marked relocked from the start so the gate never whitelists a cell for it; the region is where it renders in its own view.
+
+[[change]]
+id = "S3-POLISH-2"
+reason = "David approved at 7:52 PM ET"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 5-5, cols 98-104"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+# S3-POLISH-3: the footer F3 label matches the top bar tab ("F3:sysmon", the open app name, as the F3 page header
+# "APP :: sysmon" shows) instead of "F3:App"; "  ESC:Chat" moves 3 cells right. 16 cells per locked file, all 12 files.
+
+[[change]]
+id = "S3-POLISH-3"
+reason = "David approved at 7:52 PM ET"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 39-39, cols 39-54"
+date = "2026-12-16"
+
+# S3-POLISH-4: the F2 title shows the real app number range, computed from the app count: "[1 / Enter]" for the one
+# installed app (was "[1-9 / Enter]"), "[1-N / Enter]" for N apps.
+# Record only: 0 locked cells. The locked set is the F1 HUD with the SIM runtime; this view is not in it. The entry is
+# marked relocked from the start so the gate never whitelists a cell for it; the region is where it renders in its own view.
+
+[[change]]
+id = "S3-POLISH-4"
+reason = "David approved at 7:52 PM ET"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 3-3, cols 81-108"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+# S3-POLISH-5: with no engine the chat title model is "--" (was the RAM-tier default model name). A live engine shows
+# the model read from its files; the SIM runtime keeps its labelled SIM model, so the locked SIM renders do not change.
+# Record only: 0 locked cells. The locked set is the F1 HUD with the SIM runtime; this view is not in it. The entry is
+# marked relocked from the start so the gate never whitelists a cell for it; the region is where it renders in its own view.
+
+[[change]]
+id = "S3-POLISH-5"
+reason = "David approved at 7:52 PM ET"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 3-3, cols 9-28"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+# S5-NET-CRC-DROP: on the HUD NET row, the ETH and WIFI rows drop the muted "CRC " label (the 8-hex CRC value stays)
+# when the full row would truncate the health word at that width (at 128x40: "NET: ETH 10.77.0.11 LIVE 0fb6e337 HEALTHY").
+# TB and OFFLINE rows are byte-identical. Approved "as shown" (S5 proposal mockups golden/png/s5_proposal/) by David
+# Rush via Brainstorm, 2026-12-16 21:17 ET. Record only: 0 locked cells (every locked render is the TB row). The entry is
+# marked relocked from the start so the gate never whitelists a cell for it; the region is the NET row of the panel.
+
+[[change]]
+id = "S5-NET-CRC-DROP"
+reason = "David Rush approved via Brainstorm 2026-12-16 21:17 ET (ETH/WIFI NET row drops the CRC label when the row does not fit)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 37-37, cols 82-126"
+date = "2026-12-16"
+relocked = "2026-12-16"
+
+# S6-F2-LIVE: while the sandboxed app slot is live (app_active), the F2 APPS row shows the app as green "READY" (theme
+# green token) instead of muted "sysmon OFF" (row 5, cols 98-102). While the slot is not live, "OFF" stays unchanged.
+# Approved "as shown" (S6 mockup /workspace/swarmhud/renders/s6/f2_proposed.png, sha256
+# ecbea06e775ee3285c3f55bb1af865aef603a897581705009e3034a80bd0e491) by David Rush via Brainstorm, 2026-12-17 05:35 ET
+# (2026-12-17T05:35:00-05:00). Record only: 0 locked cells (the locked set is the F1 HUD; this view is not in it, and the
+# production HUD keeps the slot inactive). The entry is marked relocked from the start so the gate never whitelists a
+# cell for it; the region is where it renders in its own view.
+
+[[change]]
+id = "S6-F2-LIVE"
+reason = "David Rush approved via Brainstorm 2026-12-17 05:35 ET (F2 live slot: muted sysmon OFF -> green READY, mockup f2_proposed.png ecbea06e)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 5-5, cols 98-102"
+date = "2026-12-17"
+relocked = "2026-12-17"
+
+# S6-F3-LIVE: while the sandboxed app slot is live (app_active), the F3 title shows green "[LIVE]" instead of muted
+# "[OFF]" (row 3, cols 99-104), card line 1 reads "sandboxed app slot: ACTIVE  bank A  gen 1" ("ACTIVE" bold green, rest
+# muted) and a new card line 2 reads "CRC32 addd3577  self-test 2501+2501 PASS" (CRC32 value in text colour, "PASS" bold
+# green), rows 5-6. While the slot is not live, "[OFF]" and "sandboxed app slot: not active yet (S6)" stay unchanged.
+# Approved "as shown" (S6 mockup /workspace/swarmhud/renders/s6/f3_proposed.png, sha256
+# 0ed748e20bb121e56ffa76b2eaa2b36f7a2959599a2ec0beb974b5b3d8582b92) by David Rush via Brainstorm, 2026-12-17 05:35 ET
+# (2026-12-17T05:35:00-05:00). Record only: 0 locked cells (the locked set is the F1 HUD; this view is not in it, and the
+# production HUD keeps the slot inactive). The entry is marked relocked from the start so the gate never whitelists a
+# cell for it; the region is where it renders in its own view.
+
+[[change]]
+id = "S6-F3-LIVE"
+reason = "David Rush approved via Brainstorm 2026-12-17 05:35 ET (F3 live slot: [OFF] -> green [LIVE], ACTIVE bank A gen 1, CRC32 addd3577 self-test 2501+2501 PASS, mockup f3_proposed.png 0ed748e2)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 3-6, cols 82-126"
+date = "2026-12-17"
+relocked = "2026-12-17"
+
+# S9-NET-LINE: the RING-0 NET line shows the S9 cluster state only while the S9 cluster reports Local or a missing role
+# (HUD --s9-net / --s9-status). The line reads "NET: LOCAL  SELF-HEAL UNAVAILABLE" (LOCAL accent, the rest amber, all
+# bold) or "NET: <link> <ip> HOLD: NO DOCTOR" / "... HOLD: NO WITNESS" / "... HOLD: NO DOCTOR OR WITNESS" (link and ip
+# accent, the hold text amber, all bold). Approved by David Rush via Brainstorm, 2026-12-17 07:49 ET
+# (2026-12-17T07:49:00-05:00): LOCAL, NO DOCTOR and NO WITNESS as shown in the golden/png/s9 mockups; the missing-both
+# wording changed from "NO DOCTOR+WITNESS" to "NO DOCTOR OR WITNESS". The default (no S9 state) keeps today's exact NET
+# line, so this is a record only: 0 cells of golden/s2_locked change. The approved renders are locked in golden/s9_locked
+# (MANIFEST.sha256, 9 files). Missing-both is not locked: at 128x40 it is one cell too long for the panel, so it renders
+# with the S9-HOLD-IP-DROP fallback ("NET: TB HOLD: NO DOCTOR OR WITNESS"), which awaits David's OK.
+
+[[change]]
+id = "S9-NET-LINE"
+reason = "David Rush approved via Brainstorm 2026-12-17 07:49 ET (S9 NET line: LOCAL SELF-HEAL UNAVAILABLE, HOLD: NO DOCTOR, HOLD: NO WITNESS, HOLD: NO DOCTOR OR WITNESS)"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 37-37, cols 82-126"
+date = "2026-12-17"
+relocked = "2026-12-17"
+
+# S9-HOLD-IP-DROP: at 128x40 the approved missing-both text "HOLD: NO DOCTOR OR WITNESS" makes the full line
+# "NET: TB 10.77.0.11 HOLD: NO DOCTOR OR WITNESS" one cell too long for the RING-0 RUNTIME panel, so the ip is dropped
+# and the line reads "NET: TB HOLD: NO DOCTOR OR WITNESS" (TB accent, hold text amber, all bold). Other S9 lines keep the
+# ip. David Rush delegated the choice at 2026-12-17 08:25 ET ("I trust your decision") and Brainstorm picked this
+# fallback as rendered (golden/png/s9/s9-huddy-after-noboth.png fa15d04a), 2026-12-17T08:25:00-05:00. Record only: 0 cells
+# of golden/s2_locked change. The 3 missing-both renders are locked in golden/s9_locked with the other 9 S9 renders.
+
+[[change]]
+id = "S9-HOLD-IP-DROP"
+reason = "APPROVED 2026-12-17T08:25:00-05:00: David delegated (I trust your decision); Brainstorm picked the ip-drop fallback 'NET: TB HOLD: NO DOCTOR OR WITNESS' as rendered"
+files = ["node01_huddy_128x40", "node01_huddy_128x40_basic", "node01_matrix_128x40", "node01_matrix_128x40_basic", "node01_fault_128x40", "node01_fault_128x40_basic", "idle_node01_huddy_128x40", "idle_node01_huddy_128x40_basic", "idle_node01_matrix_128x40", "idle_node01_matrix_128x40_basic", "idle_node01_fault_128x40", "idle_node01_fault_128x40_basic"]
+region = "rows 37-37, cols 82-126"
+date = "2026-12-17"
+relocked = "2026-12-17"
