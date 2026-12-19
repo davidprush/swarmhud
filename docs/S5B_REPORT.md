@@ -106,18 +106,18 @@ Flap suppression: 12-16 candidates per run (median 14). processes_left=0.
     IF en4 | sc_type=Ethernet | display=Ethernet Adapter (en4) | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=inactive | sc_link=inactive | carrier=down | ipv4=- | ipv6=- | link=ETH
     IF en1 | sc_type=Ethernet | display=Thunderbolt 1 | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=inactive | sc_link=inactive | carrier=down | ipv4=- | ipv6=- | link=ignored (Thunderbolt port (member of the Thunderbolt Bridge))
     IF en2 | sc_type=Ethernet | display=Thunderbolt 2 | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=inactive | sc_link=inactive | carrier=down | ipv4=- | ipv6=- | link=ignored (Thunderbolt port (member of the Thunderbolt Bridge))
-    IF utun0 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=203.0.113.73 | ipv6=fe80::a2ce:c8ff:fefe:9bed%utun0,2001:db8::73 | link=ignored (VPN/system tunnel)
-    IF en5 | sc_type=Ethernet | display=USB 10/100/1000 LAN | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=active | sc_link=active | carrier=up | ipv4=192.0.2.92 | ipv6=fe80::876:8ff3:d8a4:7f4a%en5,fd15:1fdf:5327:4d46:18d8:75bf:ada9:8b7c | link=ETH
+    IF utun0 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=203.0.113.73 | ipv6=fe80::1%utun0,2001:db8::73 | link=ignored (VPN/system tunnel)
+    IF en5 | sc_type=Ethernet | display=USB 10/100/1000 LAN | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=active | sc_link=active | carrier=up | ipv4=192.0.2.92 | ipv6=fe80::2%en5,2001:db8::5 | link=ETH
     IF ap1 | sc_type=- | display=- | flags=BROADCAST,MULTICAST | IFF_UP=no IFF_RUNNING=no | media=n/a | sc_link=n/a | carrier=down | ipv4=- | ipv6=- | link=ignored (Wi-Fi access point (sharing))
     IF en0 | sc_type=IEEE80211 | display=Wi-Fi | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=inactive | sc_link=inactive | carrier=down | ipv4=- | ipv6=- | link=WIFI
     IF bridge0 | sc_type=Bridge | display=Thunderbolt Bridge | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=inactive | sc_link=inactive | carrier=down | ipv4=- | ipv6=- | link=TB
     IF awdl0 | sc_type=- | display=- | flags=BROADCAST,MULTICAST | IFF_UP=no IFF_RUNNING=no | media=n/a | sc_link=n/a | carrier=down | ipv4=- | ipv6=- | link=ignored (Apple Wireless Direct Link)
-    IF llw0 | sc_type=- | display=- | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::e458:17ff:feec:a7d6%llw0 | link=ignored (low-latency WLAN (AWDL companion))
-    IF utun1 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::a4c5:2812:1122:6df%utun1 | link=ignored (VPN/system tunnel)
-    IF utun2 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::c211:1ee0:6aee:2818%utun2 | link=ignored (VPN/system tunnel)
-    IF utun3 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::ce81:b1c:bd2c:69e%utun3 | link=ignored (VPN/system tunnel)
+    IF llw0 | sc_type=- | display=- | flags=UP,BROADCAST,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::3%llw0 | link=ignored (low-latency WLAN (AWDL companion))
+    IF utun1 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::4%utun1 | link=ignored (VPN/system tunnel)
+    IF utun2 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::5%utun2 | link=ignored (VPN/system tunnel)
+    IF utun3 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::6%utun3 | link=ignored (VPN/system tunnel)
     IF nan0 | sc_type=- | display=- | flags=BROADCAST,MULTICAST | IFF_UP=no IFF_RUNNING=no | media=n/a | sc_link=n/a | carrier=down | ipv4=- | ipv6=- | link=ignored (not a SystemConfiguration network interface)
-    IF utun4 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::eb02:2af5:74bb:3ff5%utun4 | link=ignored (VPN/system tunnel)
+    IF utun4 | sc_type=- | display=- | flags=UP,POINTOPOINT,RUNNING,MULTICAST | IFF_UP=yes IFF_RUNNING=yes | media=n/a | sc_link=n/a | carrier=up | ipv4=- | ipv6=fe80::7%utun4 | link=ignored (VPN/system tunnel)
     KIND TB interfaces=bridge0
     KIND ETH interfaces=en3,en4,en5
     KIND WIFI interfaces=en0
